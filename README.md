@@ -1,6 +1,6 @@
-# Sahil Sharma — Portfolio
+# Sahil Sharma | Portfolio
 
-Personal portfolio site. Plain HTML, CSS and JavaScript — no build step, no dependencies.
+Personal portfolio site. Plain HTML, CSS and JavaScript. No build step, no dependencies.
 
 ## Run locally
 
