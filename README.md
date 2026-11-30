@@ -16,7 +16,7 @@ Then open http://localhost:8000.
 |------|---------|
 | `index.html` | Page markup and content |
 | `style.css` | Theme, layout, animations |
-| `script.js` | Interactions (typing, tilt, counters, command palette, background) |
+| `script.js` | Nav state and section reveal |
 | `assets/` | Photo, favicon, résumé PDF |
 
 `client/` and `server/` hold an earlier React/Express version of the site and are not used by the live page.
