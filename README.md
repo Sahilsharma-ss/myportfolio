@@ -1,64 +1,22 @@
-# Sahil Sharma – Portfolio
+# Sahil Sharma — Portfolio
 
-A professional portfolio built with **React + Vite** (frontend) and **Node.js + Express** (backend).
+Personal portfolio site. Plain HTML, CSS and JavaScript — no build step, no dependencies.
 
-## Tech Stack
-
-| Layer    | Technology                        |
-|----------|-----------------------------------|
-| Frontend | React 19, Vite, Tailwind CSS v3   |
-| Backend  | Node.js, Express 5, CORS          |
-
-## Project Structure
-
-```
-myportfolio/
-├── client/          # React + Vite frontend
-│   ├── public/
-│   │   └── assets/  # images, resume PDF
-│   └── src/
-│       ├── components/
-│       │   ├── Navbar.jsx
-│       │   ├── Hero.jsx
-│       │   ├── About.jsx
-│       │   ├── Skills.jsx
-│       │   ├── Projects.jsx
-│       │   ├── Contact.jsx
-│       │   └── Footer.jsx
-│       └── App.jsx
-└── server/          # Express API server
-    └── index.js
-```
-
-## Getting Started
-
-### 1. Start the backend
+## Run locally
 
 ```bash
-cd server
-npm install
-npm start          # runs on http://localhost:5000
+python3 -m http.server 8000
 ```
 
-### 2. Start the frontend (development)
+Then open http://localhost:8000.
 
-```bash
-cd client
-npm install
-npm run dev        # runs on http://localhost:5173
-```
+## Structure
 
-### 3. Build for production
+| Path | Purpose |
+|------|---------|
+| `index.html` | Page markup and content |
+| `style.css` | Theme, layout, animations |
+| `script.js` | Interactions (typing, tilt, counters, command palette, background) |
+| `assets/` | Photo, favicon, résumé PDF |
 
-```bash
-cd client
-npm run build      # output in client/dist/
-```
-
-## API Endpoints
-
-| Method | Endpoint       | Description          |
-|--------|----------------|----------------------|
-| GET    | /api/projects  | Returns all projects |
-| GET    | /api/skills    | Returns skills data  |
-| GET    | /api/about     | Returns about info   |
+`client/` and `server/` hold an earlier React/Express version of the site and are not used by the live page.
