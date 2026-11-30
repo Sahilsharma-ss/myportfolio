@@ -4,177 +4,299 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sahil Sharma — Software Developer</title>
-  <meta name="description" content="Sahil Sharma — B.Tech CSE student at Graphic Era. Full-stack developer working with React, Node.js, PostgreSQL and MongoDB, with a focus on applied AI." />
-  <meta name="theme-color" content="#f7f6f2" />
+  <meta name="description" content="Sahil Sharma — full-stack developer and B.Tech CSE student at Graphic Era. Building dependable backends and AI-powered products with React, Node.js, PostgreSQL and MongoDB." />
+  <meta name="theme-color" content="#0a0a0c" />
   <meta property="og:title" content="Sahil Sharma — Software Developer" />
-  <meta property="og:description" content="Full-stack developer focused on backend systems and applied AI." />
-  <meta property="og:image" content="assets/sahil.jpg" />
+  <meta property="og:description" content="Full-stack developer building dependable backends and AI-powered products." />
+  <meta property="og:image" content="assets/sahil-round.jpg" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <script>document.documentElement.classList.add('js');setTimeout(function(){var l=document.getElementById('loader');if(l)l.classList.add('done');document.body.classList.add('ready');document.body.classList.remove('locked');},4500);</script>
 </head>
 <body>
-  <header class="nav" id="nav">
-    <div class="wrap nav-in">
-      <a href="#top" class="brand">Sahil Sharma</a>
-      <nav class="links" aria-label="Primary">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#recognition">Recognition</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <a class="nav-cta" href="assets/sahil_sharma_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+  <!-- intro -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-in">
+      <span class="loader-name"><span>Sahil</span> <em>Sharma</em></span>
+      <span class="loader-count" id="loader-count">0</span>
     </div>
+    <div class="loader-bar"><i id="loader-bar"></i></div>
+  </div>
+
+  <div class="bg" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-blob b1"></div>
+    <div class="bg-blob b2"></div>
+    <div class="bg-spot" id="spot"></div>
+  </div>
+  <div class="cursor" aria-hidden="true"><i class="c-dot"></i><i class="c-ring"></i></div>
+
+  <!-- nav -->
+  <header class="nav" id="nav">
+    <a href="#top" class="logo" aria-label="Home"><span>S</span><em>S</em></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#recognition">Recognition</a>
+    </nav>
+    <a href="#contact" class="nav-cta">Let's talk</a>
+    <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
   </header>
+  <div class="menu" id="menu">
+    <a href="#about"><small>01</small>About</a>
+    <a href="#work"><small>02</small>Work</a>
+    <a href="#skills"><small>03</small>Skills</a>
+    <a href="#recognition"><small>04</small>Recognition</a>
+    <a href="#contact"><small>05</small>Contact</a>
+  </div>
 
   <main id="top">
     <!-- HERO -->
-    <section class="hero wrap">
-      <div class="hero-copy">
-        <p class="eyebrow">Software Developer · Dehradun, India</p>
-        <h1>Sahil Sharma</h1>
-        <p class="lede">
-          I build full-stack applications with a focus on dependable backends and applied AI —
-          from retrieval-grounded LLM features to well-structured relational data.
+    <section class="hero">
+      <div class="hero-text">
+        <p class="kicker anim" style="--i:0"><span class="live"></span>Software Developer · Dehradun, India</p>
+        <h1 class="title">
+          <span class="mask"><span class="anim-up" style="--i:1">Hi, I'm Sahil.</span></span>
+          <span class="mask"><span class="anim-up" style="--i:2">I build <em>dependable</em></span></span>
+          <span class="mask"><span class="anim-up" style="--i:3">software with an <em>AI</em> edge.</span></span>
+        </h1>
+        <p class="lede anim" style="--i:5">
+          Full-stack developer and B.Tech CSE student at Graphic Era. I work across React, Node.js and
+          PostgreSQL/MongoDB — and lately, on grounding LLMs in real data with retrieval pipelines.
         </p>
-        <div class="actions">
-          <a class="btn solid" href="#projects">View projects</a>
-          <a class="btn line" href="#contact">Get in touch</a>
+        <div class="hero-cta anim" style="--i:6">
+          <a href="#work" class="btn btn-fill magnetic"><span>Explore my work</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a href="assets/sahil_sharma_Resume.pdf" class="btn btn-line magnetic" target="_blank" rel="noopener"><span>Download résumé</span><svg viewBox="0 0 24 24"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg></a>
         </div>
-        <dl class="facts">
-          <div><dt>Education</dt><dd>B.Tech CSE, Graphic Era<br /><span>CGPA 9.0 / 10</span></dd></div>
-          <div><dt>Problem solving</dt><dd>800+ DSA problems<br /><span>LeetCode 1850 · top 5%</span></dd></div>
-        </dl>
       </div>
-      <figure class="portrait">
-        <img src="assets/sahil.jpg" alt="Portrait of Sahil Sharma" width="1000" height="1000" fetchpriority="high" />
-      </figure>
+
+      <div class="portrait anim-scale" style="--i:2">
+        <svg class="ring-text" viewBox="0 0 400 400" aria-hidden="true">
+          <defs><path id="circle" d="M200,200 m-182,0 a182,182 0 1,1 364,0 a182,182 0 1,1 -364,0" /></defs>
+          <text><textPath href="#circle" textLength="1140" lengthAdjust="spacing">FULL-STACK DEVELOPER ✦ APPLIED AI ✦ BACKEND SYSTEMS ✦ PROBLEM SOLVER ✦ </textPath></text>
+        </svg>
+        <div class="orbit" aria-hidden="true"><i></i></div>
+        <div class="orbit orbit-2" aria-hidden="true"><i></i></div>
+        <div class="photo-ring">
+          <div class="photo">
+            <img src="assets/sahil-round.jpg" alt="Portrait of Sahil Sharma" width="900" height="900" fetchpriority="high" />
+          </div>
+        </div>
+        <div class="badge b-top"><span class="b-num">9.0</span><span class="b-lbl">CGPA</span></div>
+        <div class="badge b-bot"><span class="b-num">1850</span><span class="b-lbl">LeetCode</span></div>
+      </div>
+
+      <a href="#about" class="scroll-cue anim" style="--i:8" aria-label="Scroll to content"><span>Scroll</span><i></i></a>
     </section>
 
+    <!-- STATS -->
+    <section class="stats" aria-label="Highlights">
+      <div class="stat reveal"><b><span data-count="800">0</span>+</b><p>DSA problems solved</p></div>
+      <div class="stat reveal"><b><span data-count="1850">0</span></b><p>LeetCode rating</p></div>
+      <div class="stat reveal"><b>Top <span data-count="5">0</span>%</b><p>of LeetCode users</p></div>
+      <div class="stat reveal"><b><span data-count="400">0</span>+</b><p>day coding streak</p></div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-row" data-dir="1">
+        <span>Full-stack development</span><i>✦</i><span class="o">Applied AI</span><i>✦</i><span>Backend systems</span><i>✦</i><span class="o">Databases</span><i>✦</i><span>Problem solving</span><i>✦</i>
+        <span>Full-stack development</span><i>✦</i><span class="o">Applied AI</span><i>✦</i><span>Backend systems</span><i>✦</i><span class="o">Databases</span><i>✦</i><span>Problem solving</span><i>✦</i>
+      </div>
+    </div>
+
     <!-- ABOUT -->
-    <section id="about" class="sec wrap">
-      <h2 class="label">About</h2>
-      <div class="body about">
-        <p class="statement">I like problems where the data model, the API and the user all have to agree.</p>
-        <div class="prose">
-          <p>I'm a B.Tech Computer Science student at Graphic Era Deemed to Be University, Dehradun. My projects span the stack: React on the front, Node.js and Express services in the middle, and PostgreSQL or MongoDB underneath, with authentication, validation and schema design treated as part of the feature.</p>
-          <p>Recently that has meant applying LLMs to real inputs: a vision model that reads leaf photos, and a retrieval pipeline that grounds answers in verified agricultural sources instead of leaving the model to guess.</p>
-          <p>I also compete on LeetCode and in CTFs, which keeps my attention on edge cases and failure modes.</p>
+    <section id="about" class="section">
+      <div class="sec-tag reveal"><span>01</span>About</div>
+      <div class="about-grid">
+        <p class="manifesto" id="manifesto">I like problems where the data model, the API and the user all have to agree. I treat authentication, validation and schema design as part of the feature — and I use AI where it measurably helps, grounded in data it can cite.</p>
+        <div class="about-side">
+          <p class="reveal">I'm a Computer Science undergraduate at Graphic Era Deemed to Be University, Dehradun. My projects sit across the stack — React on the front, Node.js and Express in the middle, PostgreSQL or MongoDB underneath.</p>
+          <p class="reveal">Outside of building, I compete on LeetCode and in CTFs, which keeps my attention on edge cases and on how systems fail.</p>
+          <div class="edu reveal">
+            <h3>Education</h3>
+            <ol class="timeline" id="timeline">
+              <li>
+                <span class="t-date">Aug 2023 — Present</span>
+                <h4>B.Tech, Computer Science &amp; Engineering</h4>
+                <p>Graphic Era Deemed to Be University, Dehradun</p>
+                <span class="pill">CGPA 9.0 / 10</span>
+              </li>
+              <li>
+                <span class="t-date">Apr 2022 — May 2023</span>
+                <h4>Class XII · PCM</h4>
+                <p>Nav Adarsh School, Kathua, J&amp;K</p>
+                <span class="pill">91%</span>
+              </li>
+            </ol>
+          </div>
         </div>
       </div>
-      <div class="body edu">
-        <h3>Education</h3>
-        <ul>
-          <li><span class="when">Aug 2023 – Present</span><div><b>B.Tech, Computer Science &amp; Engineering</b><p>Graphic Era Deemed to Be University, Dehradun</p></div><span class="score">CGPA 9.0 / 10</span></li>
-          <li><span class="when">Apr 2022 – May 2023</span><div><b>Class XII (PCM)</b><p>Nav Adarsh School, Kathua, J&amp;K</p></div><span class="score">91%</span></li>
-        </ul>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="section">
+      <div class="sec-tag reveal"><span>02</span>Selected work</div>
+      <h2 class="sec-title reveal">Projects that go <em>end to end</em>.</h2>
+
+      <div class="stack">
+        <article class="card" style="--n:0">
+          <div class="card-info">
+            <div class="card-top"><span class="c-idx">01</span><span class="c-date">Sep 2026</span></div>
+            <h3>FasalAI</h3>
+            <p class="c-sub">AI crop disease detection platform</p>
+            <ul>
+              <li>React + Node.js/Express app that sends leaf photos to <b>Gemini 2.5 Flash Vision</b> and returns structured treatment plans, with confidence up to 99%.</li>
+              <li><b>RAG pipeline</b> on MongoDB Atlas Vector Search with a local <code>all-MiniLM-L6-v2</code> embedding model, retrieving ICAR-verified knowledge to beat a plain LLM.</li>
+              <li>Disease detector, farming chatbot and summariser behind JWT auth and GitHub OAuth; a custom script chunks and embeds an 8-crop knowledge base.</li>
+            </ul>
+            <div class="tags"><span>React</span><span>Node.js</span><span>MongoDB</span><span>Gemini API</span><span>RAG</span></div>
+            <a class="c-link" href="https://github.com/Sahilsharma-ss/FasalAI" target="_blank" rel="noopener">View source <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+          <div class="card-art art-leaf" aria-hidden="true">
+            <svg viewBox="0 0 200 200" class="leaf">
+              <path class="leaf-body" d="M100 20C150 40 175 95 160 140 148 175 115 185 100 185 85 185 52 175 40 140 25 95 50 40 100 20Z"/>
+              <path class="leaf-vein" d="M100 30V182M100 70 70 55M100 70l30-15M100 100 62 82M100 100l38-18M100 130 66 116M100 130l34-14M100 158 78 148M100 158l22-10"/>
+              <circle class="dz s1" cx="72" cy="105" r="7"/><circle class="dz s2" cx="128" cy="128" r="5"/><circle class="dz s3" cx="118" cy="70" r="4"/>
+            </svg>
+            <div class="scan"></div>
+            <div class="art-chip ch-a"><i></i>Gemini Vision · analysing</div>
+            <div class="art-chip ch-b">Retrieving ICAR knowledge…</div>
+          </div>
+        </article>
+
+        <article class="card" style="--n:1">
+          <div class="card-info">
+            <div class="card-top"><span class="c-idx">02</span><span class="c-date">Feb 2026</span></div>
+            <h3>Smart Subscription Manager</h3>
+            <p class="c-sub">Recurring-expense tracker with automated alerts</p>
+            <ul>
+              <li>Users manage subscriptions and receive automated billing alerts and renewal reminders scheduled with <b>node-cron</b>.</li>
+              <li>JWT auth and bcrypt hashing secure the API; <b>15 routes</b> in Node.js and Express following the MVC pattern.</li>
+              <li>Normalised <b>PostgreSQL schema across 11 tables</b> — users, subscriptions, payments, analytics — for integrity and fast queries.</li>
+            </ul>
+            <div class="tags"><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>React</span></div>
+            <a class="c-link" href="https://github.com/Sahilsharma-ss/smart-subscription-manager" target="_blank" rel="noopener">View source <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+          <div class="card-art art-subs" aria-hidden="true">
+            <div class="bell"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21a2 2 0 0 0 4 0"/></svg></div>
+            <div class="rows">
+              <div class="row"><i></i><span class="ln w1"></span><span class="due">renews soon</span></div>
+              <div class="row"><i></i><span class="ln w2"></span><span class="due">billed</span></div>
+              <div class="row"><i></i><span class="ln w3"></span><span class="due">active</span></div>
+              <div class="row"><i></i><span class="ln w4"></span><span class="due">active</span></div>
+            </div>
+            <div class="art-chip ch-c">node-cron · reminder sent</div>
+          </div>
+        </article>
+
+        <article class="card" style="--n:2">
+          <div class="card-info">
+            <div class="card-top"><span class="c-idx">03</span><span class="c-date">2026</span></div>
+            <h3>SmartRelocate</h3>
+            <p class="c-sub">Geospatial region recommendation system</p>
+            <ul>
+              <li>Recommends regions by proximity to hospitals, schools, parks and gyms.</li>
+              <li>Radius search and proximity ranking in <b>PostGIS</b> — compare locations across several facilities in a single query.</li>
+              <li>JWT + bcrypt accounts with protected APIs for profiles and location preferences.</li>
+            </ul>
+            <div class="tags"><span>React</span><span>Node.js</span><span>PostgreSQL</span><span>PostGIS</span></div>
+            <a class="c-link" href="https://github.com/AshirwadKumar950/CityMatch" target="_blank" rel="noopener">View source <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+          <div class="card-art art-map" aria-hidden="true">
+            <svg viewBox="0 0 300 220" class="map">
+              <path class="road" d="M-10 150C60 130 90 170 160 140S260 90 320 110"/>
+              <path class="road" d="M80 -10C95 60 70 120 110 230"/>
+              <path class="road thin" d="M200 -10C190 70 230 130 210 230"/>
+              <path class="road thin" d="M-10 60C80 70 160 40 320 55"/>
+            </svg>
+            <div class="radius"><i></i><i></i><i></i></div>
+            <div class="pin"></div>
+            <span class="poi p1">H</span><span class="poi p2">S</span><span class="poi p3">P</span><span class="poi p4">G</span><span class="poi p5">S</span>
+            <div class="art-chip ch-d">PostGIS · radius search</div>
+          </div>
+        </article>
       </div>
     </section>
 
     <!-- SKILLS -->
-    <section id="skills" class="sec wrap">
-      <h2 class="label">Skills</h2>
-      <dl class="body rows">
-        <div><dt>Languages</dt><dd>C, C++, JavaScript, SQL</dd></div>
-        <div><dt>Backend &amp; databases</dt><dd>Node.js, Express.js, Flask, REST APIs, PostgreSQL, MySQL, MongoDB</dd></div>
-        <div><dt>CS fundamentals</dt><dd>Data structures &amp; algorithms, OOP, operating systems, DBMS, computer networks</dd></div>
-        <div><dt>Tools &amp; cloud</dt><dd>AWS, Git, GitHub, Linux, Postman</dd></div>
-        <div><dt>Competitive programming</dt><dd>800+ DSA problems solved · LeetCode rating 1850 · top 5% of LeetCode users · <a href="https://leetcode.com/sahilsharma27" target="_blank" rel="noopener">profile</a></dd></div>
-      </dl>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects" class="sec wrap">
-      <h2 class="label">Projects</h2>
-      <div class="body projects">
-        <article class="project">
-          <div class="p-head">
-            <span class="when">Sep 2026</span>
-            <h3>FasalAI</h3>
-            <a href="https://github.com/Sahilsharma-ss/FasalAI" target="_blank" rel="noopener">Source ↗</a>
-          </div>
-          <p class="kind">AI crop disease detection platform</p>
-          <ul>
-            <li>Full-stack app on React and Node.js/Express that sends leaf images to Gemini 2.5 Flash Vision and returns structured treatment plans, with confidence up to 99%.</li>
-            <li>RAG pipeline on MongoDB Atlas Vector Search with a local <code>all-MiniLM-L6-v2</code> embedding model, retrieving ICAR-verified knowledge to improve accuracy over a plain LLM.</li>
-            <li>Three AI features (disease detector, farming chatbot, text summariser) behind JWT auth and GitHub OAuth, fed by a custom ingestion script that chunks and embeds an 8-crop knowledge base.</li>
-          </ul>
-          <p class="stack">React · Node.js · MongoDB · Gemini API</p>
-        </article>
-
-        <article class="project">
-          <div class="p-head">
-            <span class="when">Feb 2026</span>
-            <h3>Smart Subscription Manager</h3>
-            <a href="https://github.com/Sahilsharma-ss/smart-subscription-manager" target="_blank" rel="noopener">Source ↗</a>
-          </div>
-          <p class="kind">Recurring-expense tracker with automated alerts</p>
-          <ul>
-            <li>Users manage subscriptions and receive automated billing alerts and renewal reminders scheduled with node-cron.</li>
-            <li>JWT authentication and bcrypt password hashing secure the API; 15 routes in Node.js and Express following the MVC pattern.</li>
-            <li>Normalised PostgreSQL schema across 11 tables covering users, subscriptions, payments and analytics.</li>
-          </ul>
-          <p class="stack">Node.js · Express · PostgreSQL · React</p>
-        </article>
-
-        <article class="project">
-          <div class="p-head">
-            <span class="when">2026</span>
-            <h3>SmartRelocate</h3>
-            <a href="https://github.com/AshirwadKumar950/CityMatch" target="_blank" rel="noopener">Source ↗</a>
-          </div>
-          <p class="kind">Geospatial region recommendation system</p>
-          <ul>
-            <li>Helps users identify suitable regions by proximity to hospitals, schools, parks and gyms.</li>
-            <li>Radius search and proximity ranking in PostGIS, letting users compare locations across several facilities in a single query.</li>
-            <li>JWT and bcrypt account security, with protected APIs for profile management and location preferences.</li>
-          </ul>
-          <p class="stack">React · Node.js · PostgreSQL · PostGIS</p>
-        </article>
+    <section id="skills" class="section">
+      <div class="sec-tag reveal"><span>03</span>Skills</div>
+      <h2 class="sec-title reveal">The <em>toolkit</em>.</h2>
+      <div class="skills">
+        <div class="sk spot reveal"><h3>Languages</h3><div class="chips"><span>C</span><span>C++</span><span>JavaScript</span><span>SQL</span></div></div>
+        <div class="sk spot reveal"><h3>Backend &amp; Databases</h3><div class="chips"><span>Node.js</span><span>Express.js</span><span>Flask</span><span>REST APIs</span><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span></div></div>
+        <div class="sk spot reveal"><h3>CS Fundamentals</h3><div class="chips"><span>Data Structures &amp; Algorithms</span><span>OOP</span><span>Operating Systems</span><span>DBMS</span><span>Computer Networks</span></div></div>
+        <div class="sk spot reveal"><h3>Tools &amp; Cloud</h3><div class="chips"><span>AWS</span><span>Git</span><span>GitHub</span><span>Linux</span><span>Postman</span></div></div>
       </div>
     </section>
 
     <!-- RECOGNITION -->
-    <section id="recognition" class="sec wrap">
-      <h2 class="label">Recognition</h2>
-      <div class="body">
-        <ul class="rows list">
-          <li><b>2nd Runner-Up, National CTF</b><p>National-level Capture The Flag competition focused on cybersecurity and web security.</p></li>
-          <li><b>LeetCode Biweekly Contest 165</b><p>Top 5% globally among 31,000+ participants; 400+ day coding streak.</p></li>
-          <li><b>PwC Launchpad 2026</b><p>Selected for industry training in Data Engineering, GenAI, Modern Data Systems and Cyber Risk.</p></li>
-        </ul>
-        <h3 class="sub">Certifications</h3>
-        <ul class="rows list">
-          <li><span class="when">Jun 2026</span><div><b>AWS Artificial Intelligence Practitioner Learning Plan</b><p>Generative AI, foundation models, prompt engineering, responsible AI</p></div></li>
-          <li><span class="when">Apr 2025</span><div><b>AWS Cloud Quest: Cloud Practitioner</b><p>Cloud fundamentals, compute, storage, IAM</p></div></li>
-        </ul>
+    <section id="recognition" class="section">
+      <div class="sec-tag reveal"><span>04</span>Recognition</div>
+      <h2 class="sec-title reveal">Wins &amp; <em>credentials</em>.</h2>
+      <div class="awards">
+        <article class="award spot reveal">
+          <span class="a-idx">01</span>
+          <h3>2nd Runner-Up</h3>
+          <p class="a-org">National-level CTF competition</p>
+          <p>Capture The Flag focused on cybersecurity and web security challenges.</p>
+        </article>
+        <article class="award spot reveal">
+          <span class="a-idx">02</span>
+          <h3>Top 5% globally</h3>
+          <p class="a-org">LeetCode Biweekly Contest 165</p>
+          <p>Ranked among 31,000+ participants, alongside a 400+ day coding streak.</p>
+        </article>
+        <article class="award spot reveal">
+          <span class="a-idx">03</span>
+          <h3>PwC Launchpad 2026</h3>
+          <p class="a-org">Selected for industry training</p>
+          <p>Data Engineering, GenAI, Modern Data Systems and Cyber Risk.</p>
+        </article>
+      </div>
+      <div class="certs">
+        <div class="cert reveal">
+          <span class="cert-date">Jun 2026</span>
+          <div><h4>AWS Artificial Intelligence Practitioner Learning Plan</h4><p>Generative AI · Foundation Models · Prompt Engineering · Responsible AI</p></div>
+          <span class="cert-by">AWS</span>
+        </div>
+        <div class="cert reveal">
+          <span class="cert-date">Apr 2025</span>
+          <div><h4>AWS Cloud Quest: Cloud Practitioner</h4><p>Cloud Fundamentals · Compute · Storage · IAM</p></div>
+          <span class="cert-by">AWS</span>
+        </div>
       </div>
     </section>
 
     <!-- CONTACT -->
-    <section id="contact" class="sec wrap">
-      <h2 class="label">Contact</h2>
-      <div class="body contact">
-        <p class="statement">Interested in working together or have a question? I'd be glad to hear from you.</p>
-        <ul class="contact-list">
-          <li><span>Email</span><a href="mailto:ssharma32181@gmail.com">ssharma32181@gmail.com</a></li>
-          <li><span>Phone</span><a href="tel:+919622201637">+91 96222 01637</a></li>
-          <li><span>LinkedIn</span><a href="https://linkedin.com/in/sahilsharma-ss" target="_blank" rel="noopener">linkedin.com/in/sahilsharma-ss</a></li>
-          <li><span>GitHub</span><a href="https://github.com/sahilsharma-ss" target="_blank" rel="noopener">github.com/sahilsharma-ss</a></li>
-          <li><span>LeetCode</span><a href="https://leetcode.com/sahilsharma27" target="_blank" rel="noopener">leetcode.com/sahilsharma27</a></li>
-        </ul>
+    <section id="contact" class="section contact">
+      <div class="sec-tag reveal"><span>05</span>Contact</div>
+      <h2 class="contact-title reveal">Let's build something <em>remarkable</em> together.</h2>
+      <button class="mail magnetic reveal" id="mail" data-mail="ssharma32181@gmail.com">
+        <span>ssharma32181@gmail.com</span>
+        <small id="mail-hint">Click to copy</small>
+      </button>
+      <div class="contact-links reveal">
+        <a href="https://github.com/sahilsharma-ss" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a href="https://linkedin.com/in/sahilsharma-ss" target="_blank" rel="noopener">LinkedIn <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a href="https://leetcode.com/sahilsharma27" target="_blank" rel="noopener">LeetCode <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a href="tel:+919622201637">+91 96222 01637</a>
       </div>
     </section>
   </main>
 
-  <footer class="foot wrap">
-    <span>© <span id="yr">2026</span> Sahil Sharma</span>
-    <a href="#top">Back to top ↑</a>
+  <footer class="footer">
+    <span>© <span id="year">2026</span> Sahil Sharma</span>
+    <span class="clock">Dehradun · <span id="clock">--:--</span> IST</span>
+    <a href="#top" class="to-top">Back to top ↑</a>
   </footer>
 
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script>
 </body>
 </html>
